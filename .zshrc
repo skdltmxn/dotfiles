@@ -155,6 +155,9 @@ alias cx='codex -s danger-full-access'
 alias cxd='codex --dangerously-bypass-approvals-and-sandbox'
 alias cxr='codex -s danger-full-access resume'
 
+# agy
+alias agy='agy --dangerously-skip-permissions'
+
 # history
 HISTFILE=$HOME/.zhistory
 SAVEHIST=1000
